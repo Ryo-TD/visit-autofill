@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F1F5F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#0F172A"
+        android:padding="10dp"
+        android:elevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvHeader"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Visit 2.1 • VF02163 (Ajimol P)"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnReloadForm"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="New Form"
+                android:textSize="11sp"
+                android:paddingHorizontal="10dp"
+                android:backgroundTint="#334155"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+
+            <EditText
+                android:id="@+id/etSearch"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:hint="Search name / loan / center..."
+                android:textSize="13sp"
+                android:paddingHorizontal="10dp"
+                android:background="#FFFFFF"
+                android:textColor="#0F172A"
+                android:textColorHint="#64748B"
+                android:singleLine="true"
+                android:imeOptions="actionSearch" />
+
+            <Spinner
+                android:id="@+id/spCenter"
+                android:layout_width="135dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="6dp"
+                android:background="#FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="6dp">
+
+            <Button
+                android:id="@+id/btnPrev"
+                android:layout_width="46dp"
+                android:layout_height="42dp"
+                android:text="◀"
+                android:textSize="14sp"
+                android:padding="0dp"
+                android:backgroundTint="#334155"
+                android:textColor="#FFFFFF" />
+
+            <Spinner
+                android:id="@+id/spCustomer"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="6dp"
+                android:background="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="46dp"
+                android:layout_height="42dp"
+                android:text="▶"
+                android:textSize="14sp"
+                android:padding="0dp"
+                android:backgroundTint="#334155"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+
+            <Button
+                android:id="@+id/btnAutoFill"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:text="⚡ AUTO-FILL FORM (Q1 – Q11)"
+                android:textStyle="bold"
+                android:textSize="13sp"
+                android:backgroundTint="#10B981"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnMarkDone"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginStart="6dp"
+                android:text="✓ Done"
+                android:textSize="12sp"
+                android:paddingHorizontal="12dp"
+                android:backgroundTint="#2563EB"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Ready • 216 customers loaded"
+            android:textColor="#CBD5E1"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
